@@ -5,7 +5,7 @@ alias egrep='egrep --color=auto'              # show differences in colour
 alias fgrep='fgrep --color=auto'              # show differences in colour
 
 #alias premake5="/mnt/E278E1D278E1A58F/dev/programs/premake5/premake5"
-alias emsdk_env="source /mnt/E278E1D278E1A58F/dev/programs/emsdk/emsdk_env.sh"
+alias emsdk_env="source ~/.local/opt/emsdk/emsdk_env.sh"
 load_nvm() {
     if [ -s "$NVM_DIR/nvm.sh" ]; then
         \. "$NVM_DIR/nvm.sh"
