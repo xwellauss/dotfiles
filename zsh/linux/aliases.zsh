@@ -4,17 +4,7 @@ alias grep='grep --color'                     # show differences in colour
 alias egrep='egrep --color=auto'              # show differences in colour
 alias fgrep='fgrep --color=auto'              # show differences in colour
 
-#alias premake5="/mnt/E278E1D278E1A58F/dev/programs/premake5/premake5"
 alias emsdk_env="source ~/.local/opt/emsdk/emsdk_env.sh"
-load_nvm() {
-    if [ -s "$NVM_DIR/nvm.sh" ]; then
-        \. "$NVM_DIR/nvm.sh"
-        [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
-        echo "NVM environment activated successfully!"
-    else
-        echo "Error: Could not locate nvm.sh"
-    fi
-}
 
 alias github_ssh="ssh-add ~/.ssh/id_ed25519"
 alias iith_vpn_up="sudo wg-quick up wg0"

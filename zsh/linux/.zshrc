@@ -18,3 +18,6 @@ setopt NUMERIC_GLOB_SORT
 source "$XDG_CONFIG_HOME/zsh/aliases.zsh"
 source "$XDG_CONFIG_HOME/zsh/prompt.zsh"
 
+
+# opencode
+export PATH=/home/xwellauss/.opencode/bin:$PATH
