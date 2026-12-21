@@ -2,10 +2,12 @@
 My Dotfiles ;)
 
 ### Setting Up
+Recursively clone the repo.
+
 Install `stow`
 
 ```bash
-stow -v -t ~ zsh nvim niri sway swaylock kitty alacritty ghostty sioyek zed waybar rofi mako wpaperd
+stow -v -t ~ zsh nvim niri sway swaylock kitty alacritty ghostty sioyek zed waybar rofi mako wpaperd yazi
 ```
 
 ### Packages Used
@@ -27,4 +29,5 @@ zsh
 stow
 kitty
 rofi
+yazi
 ```

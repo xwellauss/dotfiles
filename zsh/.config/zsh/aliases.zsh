@@ -4,6 +4,15 @@ alias grep='grep --color'                     # show differences in colour
 alias egrep='egrep --color=auto'              # show differences in colour
 alias fgrep='fgrep --color=auto'              # show differences in colour
 
+# Yazi
+# function y() {
+# 	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
+# 	command yazi "$@" --cwd-file="$tmp"
+# 	IFS= read -r -d '' cwd < "$tmp"
+# 	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
+# 	command rm -f -- "$tmp"
+# }
+
 alias emsdk_env="source ~/.local/opt/emsdk/emsdk_env.sh"
 
 alias github_ssh="ssh-add ~/.ssh/id_ed25519"
