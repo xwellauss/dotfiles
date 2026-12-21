@@ -5,24 +5,53 @@
     "spacing": 4,
     "modules-left": ["niri/workspaces", "niri/window"],
     "modules-center": [],
-    "modules-right": ["clock", "pulseaudio", "backlight", "network", "battery", "tray"],
+    "modules-right": ["clock", "pulseaudio", "backlight", "network", "battery", "custom/notification", "tray"],
 
-    "niri/workspaces": { "format": "{index}" },
-    "niri/window": { "max-length": 50 },
-    "clock": { "format": "{:%a %d %b  %H:%M}" },
-    "pulseaudio": { "format": "vol {volume}%", "format-muted": "muted", "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle" },
-    // "backlight": { "format": "bri {percent}%" },
-	"backlight": {
-		"format": "bri {percent}%",
+    "niri/workspaces": {
+        "format": "{index}"
+    },
+    "niri/window": {
+        "format": "{title}",
+        "max-length": 50
+    },
+    "clock": {
+        "format": "{:%a %d %b  %H:%M}",
+        "tooltip-format": "{:%A, %d %B %Y  %H:%M}"
+    },
+    "pulseaudio": {
+        "format": "vol {volume}%",
+        "format-muted": "muted",
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+    },
+    "backlight": {
+        "format": "bri {percent}%"
+    },
+    "network": {
+        "format-wifi": "{essid} {signalStrength}%",
+        "format-ethernet": "eth",
+        "format-disconnected": "offline",
+        "tooltip-format": "{ifname} {ipaddr}",
+        "on-click": "nm-connection-editor"
+    },
+    "battery": {
+        "format": "bat {capacity}%",
+        "format-charging": "chg {capacity}%",
+        "states": {
+            "warning": 30,
+            "critical": 15
+        }
+    }, 
+   "custom/notification": {
+		"tooltip": true,
+		"format": "",
+		"return-type": "json",
+		"exec-if": "which swaync-client",
+		"exec": "swaync-client -swb",
+		"on-click": "swaync-client -t -sw",
+		"on-click-right": "swaync-client -d -sw",
+		"escape": true
 	},
-    // "network": { "format-wifi": "{essid}", "format-ethernet": "eth", "format-disconnected": "offline" },
-	"network": {
-		"format-wifi": "{essid} {signalStrength}%",
-		"format-ethernet": "eth",
-		"format-disconnected": "offline",
-		"tooltip-format": "{ifname} {ipaddr}",
-		"on-click": "kitty -e nmtui"
+	"tray": {
+		"spacing": 8
 	},
-    "battery": { "format": "bat {capacity}%", "format-charging": "chg {capacity}%" },
-    "tray": { "spacing": 8 }
 }

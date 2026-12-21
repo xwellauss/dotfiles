@@ -1,3 +1,9 @@
+@import "colors.css";
+
+/* Layout tokens (GTK3 CSS has no variables for lengths; keep in sync):
+   bar height: 26px (config) | chip margin: 4px 0 | chip radius: 6px
+   workspace button radius: 4px | chip padding: 0 12px */
+
 * {
     font-family: "JetBrainsMono Nerd Font", monospace;
     font-size: 13px;
@@ -6,35 +12,112 @@
 }
 
 window#waybar {
-    background: #1e1e2e;
-    color: #cdd6f4;
+    background-color: @bg;
+    color: @text;
 }
 
+/* Workspaces */
+
 #workspaces {
-    background: #313244;
-    /* border-radius: 8px; */
+    background-color: @surface;
+    border-radius: 6px;
     margin: 4px 0;
     padding: 0 4px;
 }
 
 #workspaces button {
     padding: 0 8px;
-    color: #6c7086;
-    background: transparent;
+    color: @muted;
+    background-color: transparent;
+    border-radius: 4px;
+}
+
+#workspaces button:hover {
+    color: @text;
+    background-color: @surface_alt;
 }
 
 #workspaces button.active {
-    color: #7fc8ff;
+    color: @accent;
+    background-color: @surface_alt;
 }
 
-#pulseaudio, #backlight, #network, #battery, #tray, #clock {
-    background: #313244;
-    color: #cdd6f4;
+#workspaces button.urgent {
+    color: @bg;
+    background-color: @critical;
+}
+
+/* Module chips */
+
+#window,
+#clock,
+#pulseaudio,
+#backlight,
+#network,
+#battery,
+#tray,
+#custom-notification {
+    background-color: @surface;
+    color: @text;
     padding: 0 12px;
     margin: 4px 0;
-    border-radius: 2px;
+    border-radius: 6px;
 }
 
-#battery.warning { color: #f9e2af; }
-#battery.critical { color: #f38ba8; }
-#pulseaudio.muted { color: #6c7086; }
+#custom-notification {
+    padding: 0 10px;
+    font-size: 14px;
+}
+
+/* Clickable chips */
+
+#pulseaudio:hover,
+#network:hover,
+#custom-notification:hover {
+    background-color: @surface_alt;
+}
+
+/* Tray */
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
+
+/* Module states */
+
+#pulseaudio.muted {
+    color: @muted;
+}
+
+#network.disconnected {
+    color: @muted;
+}
+
+#battery.charging,
+#battery.full {
+    color: @success;
+}
+
+#battery.warning {
+    color: @warning;
+}
+
+#battery.critical {
+    color: @critical;
+}
+
+#custom-notification.none,
+#custom-notification.notification,
+#custom-notification.dnd-none,
+#custom-notification.dnd-notification,
+#custom-notification.inhibited-none,
+#custom-notification.inhibited-notification,
+#custom-notification.dnd-inhibited-none,
+#custom-notification.dnd-inhibited-notification,
+#custom-notification.cc-open {
+    color: @text;
+}

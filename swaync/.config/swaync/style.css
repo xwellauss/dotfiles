@@ -1,0 +1,153 @@
+@import "colors.css";
+
+:root {
+  /* SwayNC variables — all opaque */
+  --cc-bg: rgb(var(--bg-rgb));
+  --noti-border-color: rgb(var(--surface-alt-rgb));
+  --noti-bg: var(--surface-rgb);
+  --noti-bg-alpha: 1;
+  --noti-bg-darker: rgb(var(--bg-rgb));
+  --noti-bg-alt: rgb(var(--surface-alt-rgb));
+  --noti-bg-hover: rgb(var(--surface-alt-rgb));
+  --noti-bg-focus: rgb(var(--surface-alt-rgb));
+  --noti-close-bg: rgb(var(--surface-alt-rgb));
+  --noti-close-bg-hover: rgb(var(--critical-rgb));
+  --text-color: rgb(var(--text-rgb));
+  --text-color-disabled: rgb(var(--muted-rgb));
+  --bg-selected: rgb(var(--accent-rgb));
+
+  --notification-icon-size: 48px;
+  --notification-group-icon-size: 24px;
+  --border: 1px solid var(--noti-border-color);
+  --border-radius: 8px;
+  --notification-shadow: none;
+  --font-size-body: 14px;
+  --font-size-summary: 15px;
+  --hover-tranistion: background 120ms ease;
+  --hover-transition: var(--hover-tranistion);
+  --group-collapse-tranistion: opacity 200ms ease;
+  --group-collapse-transition: var(--group-collapse-tranistion);
+
+  /* MPRIS: opaque, no shadow, smaller art */
+  --mpris-album-art-overlay: rgb(var(--surface-rgb));
+  --mpris-button-hover: rgb(var(--surface-alt-rgb));
+  --mpris-album-art-icon-size: 64px;
+  --mpris-album-art-shadow: none;
+
+  /* Volume + calendar */
+  --widget-volume-row-icon-size: 20px;
+  --widget-calendar-font-size-day: 0.9rem;
+  --widget-calendar-font-size-date: 1.2rem;
+}
+
+/* Keep collapsed groups and empty state fully opaque */
+.notification-group.collapsed.not-expanded,
+.control-center .control-center-list-placeholder {
+  opacity: 1;
+}
+.control-center .control-center-list-placeholder {
+  color: rgb(var(--muted-rgb));
+}
+
+/* Panel outline */
+.control-center {
+  border: 1px solid rgb(var(--surface-alt-rgb));
+}
+
+/* Title bar */
+.widget-title > label {
+  color: rgb(var(--muted-rgb));
+  font-size: 1.15rem;
+}
+.widget-title > button {
+  background-color: rgb(var(--surface-rgb));
+  color: rgb(var(--text-rgb));
+  border: 1px solid rgb(var(--surface-alt-rgb));
+  border-radius: 6px;
+  padding: 2px 10px;
+  box-shadow: none;
+  text-shadow: none;
+}
+.widget-title > button:hover {
+  background-color: rgb(var(--surface-alt-rgb));
+}
+
+/* Quick toggles + menubar buttons */
+.widget-buttons-grid flowboxchild > button,
+.widget-menubar > .menu-button-bar > .widget-menubar-container button,
+.widget-menubar > revealer * button {
+  background-color: rgb(var(--surface-rgb));
+  color: rgb(var(--text-rgb));
+  border: 1px solid rgb(var(--surface-alt-rgb));
+  border-radius: 6px;
+  padding: 6px 10px;
+  box-shadow: none;
+  text-shadow: none;
+}
+.widget-buttons-grid flowboxchild > button:hover,
+.widget-menubar > .menu-button-bar > .widget-menubar-container button:hover,
+.widget-menubar > revealer * button:hover {
+  background-color: rgb(var(--surface-alt-rgb));
+}
+.widget-buttons-grid flowboxchild > button.toggle:checked,
+.widget-menubar button.toggle:checked {
+  background-color: rgb(var(--accent-rgb));
+  border-color: rgb(var(--accent-rgb));
+  color: rgb(var(--bg-rgb));
+}
+
+/* Do Not Disturb switch */
+.widget-dnd switch {
+  background-color: rgb(var(--surface-alt-rgb));
+  border: none;
+}
+.widget-dnd switch:checked {
+  background-color: rgb(var(--accent-rgb));
+}
+.widget-dnd switch slider {
+  background-color: rgb(var(--text-rgb));
+  border: none;
+  min-width: 16px;
+  min-height: 16px;
+}
+
+/* Sliders (volume, brightness) */
+.control-center scale trough {
+  background-color: rgb(var(--surface-alt-rgb));
+  border: none;
+  min-height: 4px;
+  border-radius: 999px;
+}
+.control-center scale highlight {
+  background-color: rgb(var(--accent-rgb));
+  border-radius: 999px;
+}
+.control-center scale slider {
+  background-color: rgb(var(--text-rgb));
+  border: none;
+  box-shadow: none;
+  min-width: 14px;
+  min-height: 14px;
+  border-radius: 999px;
+}
+
+/* Calendar (requires SwayNC >= 0.12.7) */
+.widget-calendar .calendar-container .day-label {
+  color: rgb(var(--muted-rgb));
+}
+.widget-calendar .calendar-container .date-label {
+  color: rgb(var(--text-rgb));
+  opacity: 1;
+}
+.widget-calendar calendar > grid > label.day-number:selected {
+  background-color: rgb(var(--accent-rgb));
+  color: rgb(var(--bg-rgb));
+}
+
+/* MPRIS player controls */
+.widget-mpris .widget-mpris-player .mpris-overlay button {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: rgb(var(--text-rgb));
+}
