@@ -7,7 +7,9 @@ Recursively clone the repo.
 Install `stow`
 
 ```bash
-stow -v -t ~ zsh nvim niri sway swaylock kitty alacritty ghostty sioyek zed waybar rofi mako wpaperd yazi
+chmod +x ./themes/theme.py
+ln -sr ./themes/theme.py ~/.local/bin/theme
+stow -v -t ~ zsh nvim niri sway swaylock kitty alacritty ghostty sioyek zed waybar rofi swaync wpaperd yazi
 ```
 
 ### Packages Used
@@ -22,7 +24,6 @@ swaylock
 swayidle
 swaylock-effects
 wpaperd
-mako
 blueman-manager
 neovim
 zsh
@@ -30,4 +31,5 @@ stow
 kitty
 rofi
 yazi
+python
 ```

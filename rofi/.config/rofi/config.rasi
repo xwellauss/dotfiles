@@ -1,15 +1,10 @@
+@import "./colors.rasi"
+
 configuration {
     modi: "drun,run,window";
     show-icons: true;
     icon-theme: "breeze-dark";
     font: "Ubuntu Mono 14";
-}
-* {
-    bg: #0d0d10;
-    bg-alt: #1a1a1e;
-    fg: #ffffff;
-	fg-dim: #dddddd;
-    accent: #7d38eb;
 }
 window {
     background-color: @bg;
@@ -20,11 +15,11 @@ window {
 }
 inputbar {
     children: [prompt, entry];
-    background-color: @bg-alt;
+    background-color: @surface;
     border-radius: 8px;
     padding: 14px;
 }
-entry { text-color: @fg; }
+entry { text-color: @text; }
 prompt { text-color: @accent; enabled: false; }
 listview {
     lines: 6;
@@ -40,7 +35,7 @@ element normal.normal, element alternate.normal {
 }
 element-text {
     font: "Ubuntu Mono 14";
-    text-color: @fg-dim;
+    text-color: @subtext;
     background-color: transparent;
 }
 element selected {
