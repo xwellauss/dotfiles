@@ -1,12 +1,12 @@
 * {
-    bg: #1e1e2e;
-    surface: #313244;
-    surface-alt: #45475a;
-    text: #cdd6f4;
-    subtext: #a6adc8;
-    muted: #6c7086;
-    accent: #7fc8ff;
-    warning: #f9e2af;
-    critical: #f38ba8;
-    success: #a6e3a1;
+	bg:          #1e1e1e;
+    surface:     #252526;
+    surface-alt: #333333;
+    text:        #d4d4d4;
+    subtext:     #cccccc;
+    muted:       #858585;
+    accent:      #569cd6;
+    warning:     #cca700;
+    critical:    #f44747;
+    success:     #81b88b;
 }

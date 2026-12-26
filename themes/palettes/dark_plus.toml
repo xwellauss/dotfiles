@@ -1,0 +1,13 @@
+name = "Dark Plus"
+
+[colors]
+bg          = "#0d0d0d"
+surface     = "#161616"
+surface_alt = "#242424"
+text        = "#d4d4d4"
+subtext     = "#bdbdbd"
+muted       = "#7a7a7a"
+accent      = "#569cd6"
+warning     = "#cca700"
+critical    = "#f44747"
+success     = "#81b88b"

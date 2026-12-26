@@ -1,0 +1,13 @@
+name = "Forge"
+
+[colors]
+bg          = "#1e1e1e"
+surface     = "#252526"
+surface_alt = "#333333"
+text        = "#d4d4d4"
+subtext     = "#cccccc"
+muted       = "#858585"
+accent      = "#569cd6"
+warning     = "#cca700"
+critical    = "#f44747"
+success     = "#81b88b"

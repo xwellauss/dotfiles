@@ -1,0 +1,20 @@
+[targets.waybar]
+template = "templates/waybar-colors.css"
+output = "waybar/.config/waybar/colors.css"
+reload = ["pkill -SIGUSR2 waybar"]
+
+[targets.swaync]
+template = "templates/swaync-colors.css"
+output = "swaync/.config/swaync/colors.css"
+reload = ["swaync-client -rs"]
+
+[targets.niri]
+template = "templates/niri-colors.kdl"
+output = "niri/.config/niri/colors.kdl"
+
+[targets.rofi]
+template = "templates/rofi-colors.rasi"
+output = "rofi/.config/rofi/colors.rasi"
+
+[wallpapers]
+root = "~/Pictures/wallpapers"

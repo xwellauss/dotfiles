@@ -1,5 +1,5 @@
 [default]
-path = "/home/xwellauss/Pictures/wallpapers"
+path = "/home/xwellauss/.local/state/wallpaper-menu/collection"
 duration = "1m"
 sorting = "random"
 mode = "center"

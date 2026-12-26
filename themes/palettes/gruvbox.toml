@@ -1,0 +1,13 @@
+name = "Gruvbox Dark"
+
+[colors]
+bg          = "#282828"
+surface     = "#3c3836"
+surface_alt = "#504945"
+text        = "#ebdbb2"
+subtext     = "#d5c4a1"
+muted       = "#928374"
+accent      = "#fe8019"
+warning     = "#fabd2f"
+critical    = "#fb4934"
+success     = "#b8bb26"
