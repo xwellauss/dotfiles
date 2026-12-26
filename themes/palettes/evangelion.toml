@@ -1,0 +1,13 @@
+name = "Evangelion"
+
+[colors]
+bg          = "#09070f"
+surface     = "#120d1c"
+surface_alt = "#1d1530"
+text        = "#f8f5ff"
+subtext     = "#e1d6f5"
+muted       = "#bfb0d9"
+accent      = "#b16cff"
+warning     = "#ffb454"
+critical    = "#ff4f64"
+success     = "#7dff72"

@@ -1,11 +1,11 @@
 :root {
-  --bg-rgb:          30, 30, 30;
-  --surface-rgb:     37, 37, 38;
-  --surface-alt-rgb: 51, 51, 51;
-  --text-rgb:        212, 212, 212;
-  --muted-rgb:       133, 133, 133;
-  --accent-rgb:      86, 156, 214;
-  --warning-rgb:     204, 167, 0;
-  --critical-rgb:    244, 71, 71;
-  --success-rgb:     129, 184, 139;
+  --bg-rgb:          9, 7, 15;
+  --surface-rgb:     18, 13, 28;
+  --surface-alt-rgb: 29, 21, 48;
+  --text-rgb:        248, 245, 255;
+  --muted-rgb:       191, 176, 217;
+  --accent-rgb:      177, 108, 255;
+  --warning-rgb:     255, 180, 84;
+  --critical-rgb:    255, 79, 100;
+  --success-rgb:     125, 255, 114;
 }

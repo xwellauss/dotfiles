@@ -1,0 +1,13 @@
+name = "Evergreen Black"
+
+[colors]
+bg          = "#050806"
+surface     = "#0b120e"
+surface_alt = "#121c15"
+text        = "#f6fff8"
+subtext     = "#dcefe2"
+muted       = "#b4d1bf"
+accent      = "#4dd4ac"
+warning     = "#e6c07b"
+critical    = "#ff6b7a"
+success     = "#7ee787"

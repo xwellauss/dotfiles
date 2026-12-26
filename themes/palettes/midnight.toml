@@ -1,0 +1,13 @@
+name = "Midnight Blue"
+
+[colors]
+bg          = "#03050a"
+surface     = "#080d18"
+surface_alt = "#111a2c"
+text        = "#f7fbff"
+subtext     = "#d9e6f7"
+muted       = "#aec3dd"
+accent      = "#5aa9ff"
+warning     = "#ffd166"
+critical    = "#ff6b81"
+success     = "#5eead4"

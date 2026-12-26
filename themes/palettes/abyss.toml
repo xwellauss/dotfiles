@@ -1,0 +1,13 @@
+name = "Abyss"
+
+[colors]
+bg          = "#03060d"
+surface     = "#0a1020"
+surface_alt = "#131f33"
+text        = "#f8fbff"
+subtext     = "#dbe7f5"
+muted       = "#aebfd6"
+accent      = "#4fc3f7"
+warning     = "#ffd166"
+critical    = "#ff6b81"
+success     = "#5eead4"

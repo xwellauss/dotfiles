@@ -1,0 +1,13 @@
+name = "OLED Black"
+
+[colors]
+bg          = "#000000"
+surface     = "#0b0b0b"
+surface_alt = "#171717"
+text        = "#ffffff"
+subtext     = "#e6e6e6"
+muted       = "#bdbdbd"
+accent      = "#6cb6ff"
+warning     = "#ffd866"
+critical    = "#ff6b6b"
+success     = "#7ee787"

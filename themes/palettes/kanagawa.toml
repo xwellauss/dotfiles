@@ -1,0 +1,13 @@
+name = "Kanagawa Dragon"
+
+[colors]
+bg          = "#181616"
+surface     = "#282727"
+surface_alt = "#393836"
+text        = "#c5c9c5"
+subtext     = "#a6a69c"
+muted       = "#7a8382"
+accent      = "#8ba4b0"
+warning     = "#c4b28a"
+critical    = "#c4746e"
+success     = "#87a987"

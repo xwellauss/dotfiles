@@ -1,0 +1,13 @@
+name = "Void Violet"
+
+[colors]
+bg          = "#050308"
+surface     = "#0f0a17"
+surface_alt = "#1b1226"
+text        = "#fbf8ff"
+subtext     = "#e7ddf5"
+muted       = "#c3b4d9"
+accent      = "#c084fc"
+warning     = "#facc15"
+critical    = "#fb7185"
+success     = "#4ade80"

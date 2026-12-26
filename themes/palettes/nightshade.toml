@@ -1,0 +1,13 @@
+name = "Nightshade"
+
+[colors]
+bg          = "#08060d"
+surface     = "#100c18"
+surface_alt = "#191322"
+text        = "#faf7ff"
+subtext     = "#e6ddf5"
+muted       = "#bfb2d9"
+accent      = "#c084fc"
+warning     = "#f6c177"
+critical    = "#ff6b81"
+success     = "#7ee0a1"

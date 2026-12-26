@@ -1,0 +1,13 @@
+name = "Crimson Black"
+
+[colors]
+bg          = "#070404"
+surface     = "#130a0a"
+surface_alt = "#211010"
+text        = "#fff7f7"
+subtext     = "#f0dada"
+muted       = "#c7a9a9"
+accent      = "#ff6b6b"
+warning     = "#ffb86c"
+critical    = "#ff3b3b"
+success     = "#8bd450"
