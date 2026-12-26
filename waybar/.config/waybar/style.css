@@ -5,8 +5,13 @@
    workspace button radius: 4px | chip padding: 0 12px */
 
 * {
+    /* font-family: "Iosevka Nerd Font", monospace; */
+    /* font-family: "Iosevka Nerd Font Mono", monospace; */
+    /* font-family: "IosevkaTerm Nerd Font", monospace; */
+    /* font-family: "IosevkaTerm Nerd Font Mono", monospace; */
     font-family: "JetBrainsMono Nerd Font", monospace;
-    font-size: 13px;
+    /* font-family: "JetBrainsMono Nerd Font Mono", monospace; */
+    font-size: 14px;
     border: none;
     border-radius: 0;
 }

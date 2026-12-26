@@ -12,7 +12,9 @@ chmod +x ./themes/wallpaper-menu.py
 ln -sr ./themes/theme.py ~/.local/bin/theme
 ln -sr ./themes/wallpaper-menu.py ~/.local/bin/wallpaper-menu
 
-stow -v -t ~ zsh nvim niri swaylock kitty alacritty ghostty sioyek zed waybar rofi swaync wpaperd yazi
+stow -v -t ~ zsh nvim niri swaylock kitty alacritty ghostty sioyek zed waybar rofi swaync wpaperd yazi fonts
+
+fc-cache -f ~/.local/share/fonts
 ```
 
 ### Packages Used
@@ -35,3 +37,5 @@ rofi
 yazi
 python
 ```
+
+Fonts used are in `fonts/` along with their respective licenses.

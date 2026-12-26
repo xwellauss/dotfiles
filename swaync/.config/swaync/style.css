@@ -1,5 +1,9 @@
 @import "colors.css";
 
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+}
+
 :root {
   /* SwayNC variables — all opaque */
   --cc-bg: rgb(var(--bg-rgb));

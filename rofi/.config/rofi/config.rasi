@@ -4,13 +4,13 @@ configuration {
     modi: "drun,run,window";
     show-icons: true;
     icon-theme: "breeze-dark";
-    font: "Ubuntu Mono 14";
+	font: "JetBrainsMono Nerd Font Mono 14";
 }
 window {
     background-color: @bg;
-    border: 2px;
+    border: 1px;
     border-color: @accent;
-    border-radius: 12px;
+    border-radius: 5px;
     width: 600px;
 }
 inputbar {
@@ -34,7 +34,12 @@ element normal.normal, element alternate.normal {
     background-color: transparent;
 }
 element-text {
-    font: "Ubuntu Mono 14";
+    // font: "Iosevka Nerd Font 14";
+    // font: "Iosevka Nerd Font Mono 14";
+    // font: "IosevkaTerm Nerd Font 14";
+    // font: "IosevkaTerm Nerd Font Mon 14";
+    font: "JetBrainsMono Nerd Font Mono 14";
+    // font: "JetBrainsMono Nerd Font Mono 14";
     text-color: @subtext;
     background-color: transparent;
 }

@@ -1,0 +1,60 @@
+# font_family JetBrainsMono Nerd Font
+font_family Iosevka Nerd Font
+font_size 12.2
+
+#font_family      GeistMono NFM
+#bold_font        GeistMono NFM Bold
+#italic_font      GeistMono NFM Medium
+#bold_italic_font GeistMono NFM Bold
+#font_size 13
+
+#font_family      Iosevka NFM
+#bold_font        Iosevka NFM Bold
+#italic_font      Iosevka NFM Italic
+#bold_italic_font Iosevka NFM Bold Italic
+#font_size 14.7
+
+allow_remote_control no
+
+cursor_shape block
+shell_integration no-cursor
+enable_audio_bell no
+
+open_url_with default
+detect_urls yes
+
+remember_window_size  yes
+initial_window_width  640
+initial_window_height 400
+
+include ./colors.conf
+
+hide_window_decorations yes
+
+selection_foreground #ffffff
+selection_background #264f78
+
+
+# Tabline styling
+tab_bar_style        powerline
+tab_powerline_style  slanted
+tab_bar_edge         bottom
+active_tab_font_style   bold
+inactive_tab_font_style normal
+tab_title_template "{index}"
+
+
+map ctrl+shift+f launch --cwd=current
+map ctrl+shift+t launch --type=tab --cwd=current
+
+map ctrl+shift+l resize_window narrower
+map ctrl+shift+h resize_window wider
+map ctrl+shift+k resize_window taller
+map ctrl+shift+j resize_window shorter 3
+
+enabled_layouts tall:bias=70;full_size=1;mirrored=false
+
+map ctrl+h neighboring_window left
+map ctrl+l neighboring_window right
+map ctrl+k neighboring_window up
+map ctrl+j neighboring_window down
