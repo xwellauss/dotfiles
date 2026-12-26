@@ -8,6 +8,10 @@ template = "templates/swaync-colors.css"
 output = "swaync/.config/swaync/colors.css"
 reload = ["swaync-client -rs"]
 
+[targets.swaylock]
+template = "templates/swaylock.conf"
+output   = "swaylock/.config/swaylock/config"
+
 [targets.niri]
 template = "templates/niri-colors.kdl"
 output = "niri/.config/niri/colors.kdl"
@@ -15,6 +19,7 @@ output = "niri/.config/niri/colors.kdl"
 [targets.rofi]
 template = "templates/rofi-colors.rasi"
 output = "rofi/.config/rofi/colors.rasi"
+
 
 [wallpapers]
 root = "~/Pictures/wallpapers"
