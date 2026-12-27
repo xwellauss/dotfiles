@@ -19,23 +19,23 @@
         "tooltip-format": "{:%A, %d %B %Y  %H:%M}"
     },
     "pulseaudio": {
-        "format": "vol {volume}%",
-        "format-muted": "muted",
+        "format": " {volume}%",
+        "format-muted": "󰝟",
         "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
     },
     "backlight": {
-        "format": "bri {percent}%"
+        "format": "󰃞 {percent}%"
     },
     "network": {
-        "format-wifi": "{essid} {signalStrength}%",
-        "format-ethernet": "eth",
-        "format-disconnected": "offline",
-        "tooltip-format": "{ifname} {ipaddr}",
+        "format-wifi": "󰖩 {essid}",
+        "format-ethernet": "󰈀",
+        "format-disconnected": "",
+        "tooltip-format": "{ifname} {ipaddr} {signalStrength}%",
         "on-click": "nm-connection-editor"
     },
     "battery": {
-        "format": "bat {capacity}%",
-        "format-charging": "chg {capacity}%",
+        "format": "󰂂 {capacity}%",
+        "format-charging": "󰂄 {capacity}%",
         "states": {
             "warning": 30,
             "critical": 15
@@ -43,7 +43,7 @@
     }, 
    "custom/notification": {
 		"tooltip": true,
-		"format": "",
+		"format": "",
 		"return-type": "json",
 		"exec-if": "which swaync-client",
 		"exec": "swaync-client -swb",
